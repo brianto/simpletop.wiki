@@ -1,1 +1,1 @@
-Welcome to the simpletop wiki!
+Welcome to the simpletop wiki!!
