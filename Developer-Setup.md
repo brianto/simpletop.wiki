@@ -14,6 +14,10 @@ Run `nvm install v6.3.1`. This should match what is in this repository's `.nvmrc
 
 Then run `nvm use` to switch to the correct node version.
 
+## Clone repository
+
+Run `git clone git@github.com:brianto/simpletop.git`.
+
 ## Installing Toolchain
 
 Install the [`gulp`](http://gulpjs.com/) build tool by running `npm install --global gulp-cli`.
