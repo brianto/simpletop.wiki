@@ -1,10 +1,18 @@
 # Mac OSX
 
+## Clone respository
+
+Run `git clone git@github.com:brianto/simpletop.git` from a terminal.
+
+Alternatively if you prefer https, run `https://github.com/brianto/simpletop.git`. If you have a GitHub client you wish to use, refer to those installation instructions.
+
 ## Installing Node Version Manager (nvm)
 
 [`nvm`](https://github.com/creationix/nvm) is a simple Node.js version manager.
 
-Install `nvm` by following the install guide on their [GitHub](https://github.com/creationix/nvm) page. If you prefer homebrew-based installations, run `brew install nvm`.
+Install `nvm` by following the install guide on their [GitHub](https://github.com/creationix/nvm) page. **Do not** install `nvm` via Homebrew because [it is unsupported](https://github.com/creationix/nvm/)
+
+> Homebrew installation is not supported. If you have issues with homebrew-installed `nvm`, please `brew uninstall` it, and install it using the instructions below, before filing an issue.
 
 You may need to restart your terminal for your shell to locate `nvm`.
 
