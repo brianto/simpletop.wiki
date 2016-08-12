@@ -17,8 +17,8 @@ Preinstalled applications (ideas, in-progress):
 
 ## Install an application
 
-As a **user**, I want to **install an application I don't have** so that **I can use it**.
+> As a **user**, I want to **install an application I don't have** so that **I can use it**.
 
 ## Close an application
 
-As a **user**, I want to **close an application when I'm done with it** so that **I can focus on other applications**.
+> As a **user**, I want to **close an application when I'm done with it** so that **I can focus on other applications**.
