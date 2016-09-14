@@ -22,3 +22,7 @@ Preinstalled applications (ideas, in-progress):
 ## Close an application
 
 > As a **user**, I want to **close an application when I'm done with it** so that **I can focus on other applications**.
+
+## Uninstall an application
+
+> As a **user**, I want to **uninstall an application that is no longer needed** so that **I can make space for other applications**.
