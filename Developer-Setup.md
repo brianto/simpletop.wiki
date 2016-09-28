@@ -33,3 +33,7 @@ Install the [`gulp`](http://gulpjs.com/) build tool by running `npm install --gl
 Install the [`bower`](https://bower.io/) client-side JavaScript dependency manager by running `npm install --global bower`.
 
 Run `npm install --dev` to install all dependencies.
+
+# Running
+
+Run `gulp server` and visit http://localhost:8000
