@@ -36,4 +36,4 @@ Run `npm install --dev` to install all dependencies.
 
 # Running
 
-Run `gulp server` and visit http://localhost:8000
+Run `gulp server` and visit [http://localhost:8000](http://localhost:8000).
