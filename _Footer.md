@@ -1,1 +1,2 @@
 [![Stories in Ready](https://badge.waffle.io/brianto/simpletop.svg?label=ready&title=Ready)](http://waffle.io/brianto/simpletop)
+[![Build Status](https://travis-ci.org/brianto/simpletop.svg?branch=master)](https://travis-ci.org/brianto/simpletop)
